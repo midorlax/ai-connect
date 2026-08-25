@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Connect</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="badge">社内経験者検索</p>
+        <h1>AI Connect</h1>
+        <p class="tagline">社内の経験と人を、AIでつなぐ</p>
+        <p class="lead">
+          業務で困ったことを入力すると、社内の経験者を探します。
+        </p>
+      </header>
+
+      <main class="card">
+        <label class="label" for="query">業務で困っていること</label>
+        <textarea
+          id="query"
+          rows="5"
+          placeholder="例：SAPの電子銀行報告書について詳しい人を探しています"
+        ></textarea>
+        <button id="search-button" type="button">経験者を探す</button>
+        <p id="status" class="status" role="status"></p>
+        <section id="results" class="results" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <script src="search.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
